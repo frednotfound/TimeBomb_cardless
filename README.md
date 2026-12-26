@@ -1,4 +1,4 @@
-# 最後一線
+# 驚爆倫敦
 
 4～8 人聚會用的無卡剪線推理遊戲。一人一支手機，純前端，放在 GitHub Pages，用 Firebase Firestore 同步。
 
